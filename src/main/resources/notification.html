@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #28a745;
+            text-align: center;
+        }
+        .order-details {
+            margin-top: 20px;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+        }
+        .order-details p {
+            margin: 8px 0;
+        }
+        .btn {
+            display: inline-block;
+            background: #28a745;
+            color: #fff;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        .btn:hover {
+            background: #218838;
+        }
+        .footer {
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✅ Thank You for Your Order!</h1>
+        <p>Your order has been successfully placed. We’ll send you an email confirmation shortly.</p>
+
+        <div class="order-details">
+            <h2>Order Summary</h2>
+			<p><strong>Name:</strong> ${name}</p>
+            <p><strong>Order Number:</strong> ${orderNumber}</p>
+            <p><strong>Date:</strong> February 26, 2026</p>
+            <p><strong>Message :</strong> ${message}</p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 YourStore. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>

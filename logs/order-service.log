@@ -1,0 +1,670 @@
+2026-03-18T15:36:42.193+05:30  INFO 29516 --- [order-service] [main] c.s.o.OrderServiceApplication            : Starting OrderServiceApplication using Java 21.0.10 with PID 29516 (C:\Users\SaikrishnaTallapally\Documents\MyDrive\SNP\pROJECTS\Backend\order-service\target\classes started by SaikrishnaTallapally in C:\Users\SaikrishnaTallapally\Documents\MyDrive\SNP\pROJECTS\Backend\order-service)
+2026-03-18T15:36:42.199+05:30  INFO 29516 --- [order-service] [main] c.s.o.OrderServiceApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-03-18T15:36:43.373+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:36:43.401+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:36:43.411+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:36:43.412+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:36:43.461+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:36:43.461+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:36:43.472+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:36:43.472+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:36:43.485+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:36:43.486+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:36:43.497+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:36:43.497+05:30 DEBUG 29516 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:36:44.072+05:30  INFO 29516 --- [order-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=66ef9821-6fbd-3de5-81a5-9ba43c2afe56
+2026-03-18T15:36:44.209+05:30 DEBUG 29516 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.circuitbreaker.configure.CircuitBreakerAspect.circuitBreakerAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker) throws java.lang.Throwable
+2026-03-18T15:36:44.216+05:30 DEBUG 29516 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.micrometer.configure.TimerAspect.timerAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.micrometer.annotation.Timer) throws java.lang.Throwable
+2026-03-18T15:36:44.218+05:30 DEBUG 29516 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.ratelimiter.configure.RateLimiterAspect.rateLimiterAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.ratelimiter.annotation.RateLimiter) throws java.lang.Throwable
+2026-03-18T15:36:44.220+05:30 DEBUG 29516 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.retry.configure.RetryAspect.retryAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.retry.annotation.Retry) throws java.lang.Throwable
+2026-03-18T15:36:44.223+05:30 DEBUG 29516 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.timelimiter.configure.TimeLimiterAspect.timeLimiterAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.timelimiter.annotation.TimeLimiter) throws java.lang.Throwable
+2026-03-18T15:36:44.970+05:30  INFO 29516 --- [order-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-03-18T15:36:44.982+05:30  INFO 29516 --- [order-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-18T15:36:44.983+05:30  INFO 29516 --- [order-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-18T15:36:45.055+05:30  INFO 29516 --- [order-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-18T15:36:45.055+05:30  INFO 29516 --- [order-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2761 ms
+2026-03-18T15:36:47.561+05:30  INFO 29516 --- [order-service] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-03-18T15:36:49.125+05:30  INFO 29516 --- [order-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 26 endpoints beneath base path '/actuator'
+2026-03-18T15:36:49.264+05:30  INFO 29516 --- [order-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-03-18T15:36:49.287+05:30  INFO 29516 --- [order-service] [main] c.s.o.OrderServiceApplication            : Started OrderServiceApplication in 7.734 seconds (process running for 8.341)
+2026-03-18T15:46:30.151+05:30  INFO 29516 --- [order-service] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18T15:46:30.152+05:30  INFO 29516 --- [order-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-18T15:46:30.155+05:30  INFO 29516 --- [order-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-03-18T15:55:33.863+05:30  INFO 308 --- [order-service] [main] c.s.o.OrderServiceApplication            : Starting OrderServiceApplication using Java 21.0.10 with PID 308 (C:\Users\SaikrishnaTallapally\Documents\MyDrive\SNP\pROJECTS\Backend\order-service\target\classes started by SaikrishnaTallapally in C:\Users\SaikrishnaTallapally\Documents\MyDrive\SNP\pROJECTS\Backend\order-service)
+2026-03-18T15:55:33.867+05:30  INFO 308 --- [order-service] [main] c.s.o.OrderServiceApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-03-18T15:55:34.897+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:55:34.899+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:55:34.906+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:55:34.907+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:55:34.941+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:55:34.942+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:55:34.958+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:55:34.958+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:55:34.984+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:55:34.984+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:55:35.013+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:55:35.013+05:30 DEBUG 308 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:55:35.591+05:30  INFO 308 --- [order-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=66ef9821-6fbd-3de5-81a5-9ba43c2afe56
+2026-03-18T15:55:35.737+05:30 DEBUG 308 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.circuitbreaker.configure.CircuitBreakerAspect.circuitBreakerAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker) throws java.lang.Throwable
+2026-03-18T15:55:35.748+05:30 DEBUG 308 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.micrometer.configure.TimerAspect.timerAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.micrometer.annotation.Timer) throws java.lang.Throwable
+2026-03-18T15:55:35.752+05:30 DEBUG 308 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.ratelimiter.configure.RateLimiterAspect.rateLimiterAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.ratelimiter.annotation.RateLimiter) throws java.lang.Throwable
+2026-03-18T15:55:35.756+05:30 DEBUG 308 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.retry.configure.RetryAspect.retryAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.retry.annotation.Retry) throws java.lang.Throwable
+2026-03-18T15:55:35.759+05:30 DEBUG 308 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.timelimiter.configure.TimeLimiterAspect.timeLimiterAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.timelimiter.annotation.TimeLimiter) throws java.lang.Throwable
+2026-03-18T15:55:36.488+05:30  INFO 308 --- [order-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-03-18T15:55:36.502+05:30  INFO 308 --- [order-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-18T15:55:36.502+05:30  INFO 308 --- [order-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-18T15:55:36.578+05:30  INFO 308 --- [order-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-18T15:55:36.578+05:30  INFO 308 --- [order-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2655 ms
+2026-03-18T15:55:38.557+05:30  INFO 308 --- [order-service] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-03-18T15:55:39.941+05:30  INFO 308 --- [order-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 26 endpoints beneath base path '/actuator'
+2026-03-18T15:55:40.136+05:30  INFO 308 --- [order-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-03-18T15:55:40.164+05:30  INFO 308 --- [order-service] [main] c.s.o.OrderServiceApplication            : Started OrderServiceApplication in 6.905 seconds (process running for 7.512)
+2026-03-18T15:55:53.957+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18T15:55:53.958+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-18T15:55:53.960+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-03-18T15:56:16.382+05:30 DEBUG 308 --- [order-service] [http-nio-8081-exec-2] i.g.r.s.retry.configure.RetryAspect      : Created or retrieved retry 'inventory' with max attempts rate '3'  for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T15:56:16.412+05:30 DEBUG 308 --- [order-service] [http-nio-8081-exec-2] i.g.r.s.c.c.CircuitBreakerAspect         : Created or retrieved circuit breaker 'inventory' with failure rate '50.0' for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T15:56:17.208+05:30 DEBUG 308 --- [order-service] [http-nio-8081-exec-2] i.g.r.c.i.CircuitBreakerStateMachine     : CircuitBreaker 'inventory' succeeded:
+2026-03-18T15:56:17.210+05:30 DEBUG 308 --- [order-service] [http-nio-8081-exec-2] i.g.r.c.i.CircuitBreakerStateMachine     : Event SUCCESS published: 2026-03-18T15:56:17.209137700+05:30[Asia/Calcutta]: CircuitBreaker 'inventory' recorded a successful call. Elapsed time: 792 ms
+2026-03-18T15:56:17.216+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-2] c.s.o.client.service.OrderService        : Start - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=ea56acff-d6ee-42bf-a821-09ce8fda09e2, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T15:56:17.275+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-2] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = order-service-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-03-18T15:56:17.354+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-2] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-03-18T15:56:17.419+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-2] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=order-service-producer-1] Instantiated an idempotent producer.
+2026-03-18T15:56:17.525+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-03-18T15:56:17.525+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-03-18T15:56:17.525+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1773829577522
+2026-03-18T15:56:18.301+05:30  WARN 308 --- [order-service] [kafka-producer-network-thread | order-service-producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=order-service-producer-1] The metadata response from the cluster reported a recoverable issue with correlation id 2 : {order-placed=LEADER_NOT_AVAILABLE}
+2026-03-18T15:56:18.304+05:30  INFO 308 --- [order-service] [kafka-producer-network-thread | order-service-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=order-service-producer-1] Cluster ID: _3swNlu4QX2CpPn12NtuTg
+2026-03-18T15:56:18.430+05:30  INFO 308 --- [order-service] [kafka-producer-network-thread | order-service-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=order-service-producer-1] ProducerId set to 0 with epoch 0
+2026-03-18T15:56:18.473+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-2] c.s.o.client.service.OrderService        : End - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=ea56acff-d6ee-42bf-a821-09ce8fda09e2, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T15:56:18.474+05:30  INFO 308 --- [order-service] [http-nio-8081-exec-2] c.s.o.client.service.OrderService        : Order placed. orderNumber=ea56acff-d6ee-42bf-a821-09ce8fda09e2, sku=64e73793-232a-4ac9-9509-835cb87c4c4e, qty=1
+2026-03-18T15:58:07.631+05:30  INFO 48352 --- [order-service] [main] c.s.o.OrderServiceApplication            : Starting OrderServiceApplication using Java 21.0.10 with PID 48352 (C:\Users\SaikrishnaTallapally\Documents\MyDrive\SNP\pROJECTS\Backend\order-service\target\classes started by SaikrishnaTallapally in C:\Users\SaikrishnaTallapally\Documents\MyDrive\SNP\pROJECTS\Backend\order-service)
+2026-03-18T15:58:07.634+05:30  INFO 48352 --- [order-service] [main] c.s.o.OrderServiceApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-03-18T15:58:08.998+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:58:09.000+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:58:09.012+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:58:09.012+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:58:09.086+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:58:09.087+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:58:09.116+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:58:09.117+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:58:09.143+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:58:09.145+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:58:09.167+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T15:58:09.167+05:30 DEBUG 48352 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T15:58:09.755+05:30  INFO 48352 --- [order-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=66ef9821-6fbd-3de5-81a5-9ba43c2afe56
+2026-03-18T15:58:09.884+05:30 DEBUG 48352 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.circuitbreaker.configure.CircuitBreakerAspect.circuitBreakerAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker) throws java.lang.Throwable
+2026-03-18T15:58:09.893+05:30 DEBUG 48352 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.micrometer.configure.TimerAspect.timerAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.micrometer.annotation.Timer) throws java.lang.Throwable
+2026-03-18T15:58:09.896+05:30 DEBUG 48352 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.ratelimiter.configure.RateLimiterAspect.rateLimiterAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.ratelimiter.annotation.RateLimiter) throws java.lang.Throwable
+2026-03-18T15:58:09.898+05:30 DEBUG 48352 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.retry.configure.RetryAspect.retryAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.retry.annotation.Retry) throws java.lang.Throwable
+2026-03-18T15:58:09.901+05:30 DEBUG 48352 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.timelimiter.configure.TimeLimiterAspect.timeLimiterAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.timelimiter.annotation.TimeLimiter) throws java.lang.Throwable
+2026-03-18T15:58:10.694+05:30  INFO 48352 --- [order-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-03-18T15:58:10.707+05:30  INFO 48352 --- [order-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-18T15:58:10.708+05:30  INFO 48352 --- [order-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-18T15:58:10.783+05:30  INFO 48352 --- [order-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-18T15:58:10.783+05:30  INFO 48352 --- [order-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3073 ms
+2026-03-18T15:58:12.781+05:30  INFO 48352 --- [order-service] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-03-18T15:58:14.267+05:30  INFO 48352 --- [order-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 26 endpoints beneath base path '/actuator'
+2026-03-18T15:58:14.491+05:30  INFO 48352 --- [order-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-03-18T15:58:14.520+05:30  INFO 48352 --- [order-service] [main] c.s.o.OrderServiceApplication            : Started OrderServiceApplication in 7.452 seconds (process running for 8.074)
+2026-03-18T15:58:26.350+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18T15:58:26.352+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-18T15:58:26.355+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-03-18T15:59:02.219+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-2] i.g.r.s.retry.configure.RetryAspect      : Created or retrieved retry 'inventory' with max attempts rate '3'  for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T15:59:02.239+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-2] i.g.r.s.c.c.CircuitBreakerAspect         : Created or retrieved circuit breaker 'inventory' with failure rate '50.0' for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T15:59:03.022+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-2] i.g.r.c.i.CircuitBreakerStateMachine     : CircuitBreaker 'inventory' succeeded:
+2026-03-18T15:59:03.024+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-2] i.g.r.c.i.CircuitBreakerStateMachine     : Event SUCCESS published: 2026-03-18T15:59:03.023263200+05:30[Asia/Calcutta]: CircuitBreaker 'inventory' recorded a successful call. Elapsed time: 777 ms
+2026-03-18T15:59:03.029+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-2] c.s.o.client.service.OrderService        : Start - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=444f0f8f-7427-4fa8-a2f7-8ed69fc44eda, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T15:59:03.087+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-2] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = order-service-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-03-18T15:59:03.162+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-2] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-03-18T15:59:03.195+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-2] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=order-service-producer-1] Instantiated an idempotent producer.
+2026-03-18T15:59:03.299+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-03-18T15:59:03.299+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-03-18T15:59:03.299+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1773829743296
+2026-03-18T15:59:03.983+05:30  INFO 48352 --- [order-service] [kafka-producer-network-thread | order-service-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=order-service-producer-1] Cluster ID: _3swNlu4QX2CpPn12NtuTg
+2026-03-18T15:59:03.985+05:30  INFO 48352 --- [order-service] [kafka-producer-network-thread | order-service-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=order-service-producer-1] ProducerId set to 1 with epoch 0
+2026-03-18T15:59:04.009+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-2] c.s.o.client.service.OrderService        : End - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=444f0f8f-7427-4fa8-a2f7-8ed69fc44eda, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T15:59:04.010+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-2] c.s.o.client.service.OrderService        : Order placed. orderNumber=444f0f8f-7427-4fa8-a2f7-8ed69fc44eda, sku=64e73793-232a-4ac9-9509-835cb87c4c4e, qty=1
+2026-03-18T16:01:25.988+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-5] i.g.r.s.retry.configure.RetryAspect      : Created or retrieved retry 'inventory' with max attempts rate '3'  for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:01:25.989+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-5] i.g.r.s.c.c.CircuitBreakerAspect         : Created or retrieved circuit breaker 'inventory' with failure rate '50.0' for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:01:26.008+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-5] i.g.r.c.i.CircuitBreakerStateMachine     : CircuitBreaker 'inventory' succeeded:
+2026-03-18T16:01:26.008+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-5] i.g.r.c.i.CircuitBreakerStateMachine     : Event SUCCESS published: 2026-03-18T16:01:26.008278400+05:30[Asia/Calcutta]: CircuitBreaker 'inventory' recorded a successful call. Elapsed time: 18 ms
+2026-03-18T16:01:26.014+05:30 ERROR 48352 --- [order-service] [http-nio-8081-exec-5] c.s.o.exception.GlobalExceptionHandler   : Stocks Unaviable for the request product
+
+com.snp.order_service.exception.OutOfStockException: SKU 64e73793-232a-4ac9-9509-835cb87c4c4e is currently out of stock.
+	at com.snp.order_service.client.service.OrderService.placeOrderNew(OrderService.java:72) ~[classes/:na]
+	at com.snp.order_service.controller.OrderController.placeOrders(OrderController.java:52) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.50.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.50.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-03-18T16:01:50.445+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-6] i.g.r.s.retry.configure.RetryAspect      : Created or retrieved retry 'inventory' with max attempts rate '3'  for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:01:50.447+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-6] i.g.r.s.c.c.CircuitBreakerAspect         : Created or retrieved circuit breaker 'inventory' with failure rate '50.0' for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:01:50.460+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-6] i.g.r.c.i.CircuitBreakerStateMachine     : CircuitBreaker 'inventory' succeeded:
+2026-03-18T16:01:50.460+05:30 DEBUG 48352 --- [order-service] [http-nio-8081-exec-6] i.g.r.c.i.CircuitBreakerStateMachine     : Event SUCCESS published: 2026-03-18T16:01:50.460648300+05:30[Asia/Calcutta]: CircuitBreaker 'inventory' recorded a successful call. Elapsed time: 13 ms
+2026-03-18T16:01:50.461+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-6] c.s.o.client.service.OrderService        : Start - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=fa82894b-4ce9-4b27-b47b-7c218b6353d5, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T16:01:50.461+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-6] c.s.o.client.service.OrderService        : End - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=fa82894b-4ce9-4b27-b47b-7c218b6353d5, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T16:01:50.462+05:30  INFO 48352 --- [order-service] [http-nio-8081-exec-6] c.s.o.client.service.OrderService        : Order placed. orderNumber=fa82894b-4ce9-4b27-b47b-7c218b6353d5, sku=64e73793-232a-4ac9-9509-835cb87c4c4e, qty=1
+2026-03-18T16:27:46.372+05:30  INFO 47220 --- [order-service] [main] c.s.o.OrderServiceApplication            : Starting OrderServiceApplication using Java 21.0.10 with PID 47220 (C:\Users\SaikrishnaTallapally\Documents\MyDrive\SNP\pROJECTS\Backend\order-service\target\classes started by SaikrishnaTallapally in C:\Users\SaikrishnaTallapally\Documents\MyDrive\SNP\pROJECTS\Backend\order-service)
+2026-03-18T16:27:46.374+05:30  INFO 47220 --- [order-service] [main] c.s.o.OrderServiceApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-03-18T16:27:47.513+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T16:27:47.514+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T16:27:47.529+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T16:27:47.530+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T16:27:47.584+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T16:27:47.585+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T16:27:47.605+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T16:27:47.605+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T16:27:47.636+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T16:27:47.636+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T16:27:47.658+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.RxJava2OnClasspathCondition    : RxJava2 related Aspect extensions are not activated, because RxJava2 is not on the classpath.
+2026-03-18T16:27:47.660+05:30 DEBUG 47220 --- [order-service] [main] i.g.r.s.u.ReactorOnClasspathCondition    : Reactor related Aspect extensions are not activated because Resilience4j Reactor module is not on the classpath.
+2026-03-18T16:27:48.251+05:30  INFO 47220 --- [order-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=66ef9821-6fbd-3de5-81a5-9ba43c2afe56
+2026-03-18T16:27:48.439+05:30 DEBUG 47220 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.circuitbreaker.configure.CircuitBreakerAspect.circuitBreakerAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker) throws java.lang.Throwable
+2026-03-18T16:27:48.449+05:30 DEBUG 47220 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.micrometer.configure.TimerAspect.timerAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.micrometer.annotation.Timer) throws java.lang.Throwable
+2026-03-18T16:27:48.452+05:30 DEBUG 47220 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.ratelimiter.configure.RateLimiterAspect.rateLimiterAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.ratelimiter.annotation.RateLimiter) throws java.lang.Throwable
+2026-03-18T16:27:48.456+05:30 DEBUG 47220 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.retry.configure.RetryAspect.retryAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.retry.annotation.Retry) throws java.lang.Throwable
+2026-03-18T16:27:48.459+05:30 DEBUG 47220 --- [order-service] [main] .s.a.a.a.ReflectiveAspectJAdvisorFactory : Found AspectJ method: public java.lang.Object io.github.resilience4j.spring6.timelimiter.configure.TimeLimiterAspect.timeLimiterAroundAdvice(org.aspectj.lang.ProceedingJoinPoint,io.github.resilience4j.timelimiter.annotation.TimeLimiter) throws java.lang.Throwable
+2026-03-18T16:27:49.239+05:30  INFO 47220 --- [order-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-03-18T16:27:49.255+05:30  INFO 47220 --- [order-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-18T16:27:49.256+05:30  INFO 47220 --- [order-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-03-18T16:27:49.333+05:30  INFO 47220 --- [order-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-18T16:27:49.334+05:30  INFO 47220 --- [order-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2886 ms
+2026-03-18T16:27:51.617+05:30  INFO 47220 --- [order-service] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-03-18T16:27:53.284+05:30  INFO 47220 --- [order-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 26 endpoints beneath base path '/actuator'
+2026-03-18T16:27:53.465+05:30  INFO 47220 --- [order-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-03-18T16:27:53.497+05:30  INFO 47220 --- [order-service] [main] c.s.o.OrderServiceApplication            : Started OrderServiceApplication in 7.614 seconds (process running for 8.196)
+2026-03-18T16:42:56.374+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18T16:42:56.375+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-18T16:42:56.383+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-03-18T16:42:56.681+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-2] i.g.r.s.retry.configure.RetryAspect      : Created or retrieved retry 'inventory' with max attempts rate '3'  for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:42:56.705+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-2] i.g.r.s.c.c.CircuitBreakerAspect         : Created or retrieved circuit breaker 'inventory' with failure rate '50.0' for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:42:57.510+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-2] i.g.r.c.i.CircuitBreakerStateMachine     : CircuitBreaker 'inventory' succeeded:
+2026-03-18T16:42:57.512+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-2] i.g.r.c.i.CircuitBreakerStateMachine     : Event SUCCESS published: 2026-03-18T16:42:57.511745100+05:30[Asia/Calcutta]: CircuitBreaker 'inventory' recorded a successful call. Elapsed time: 801 ms
+2026-03-18T16:42:57.516+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-2] c.s.o.client.service.OrderService        : Start - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=e3a3019b-fc91-40a1-b534-4d92226a0f82, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T16:42:57.571+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-2] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = order-service-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-03-18T16:42:57.644+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-2] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-03-18T16:42:57.682+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-2] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=order-service-producer-1] Instantiated an idempotent producer.
+2026-03-18T16:42:57.786+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-03-18T16:42:57.786+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-03-18T16:42:57.786+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1773832377781
+2026-03-18T16:42:58.474+05:30  INFO 47220 --- [order-service] [kafka-producer-network-thread | order-service-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=order-service-producer-1] Cluster ID: 5hCsbhJ0Sd63AOTW3-y5zw
+2026-03-18T16:42:58.499+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-2] c.s.o.client.service.OrderService        : End - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=e3a3019b-fc91-40a1-b534-4d92226a0f82, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T16:42:58.501+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-2] c.s.o.client.service.OrderService        : Order placed. orderNumber=e3a3019b-fc91-40a1-b534-4d92226a0f82, sku=795fa52a-1ca0-436b-b2d0-c6536f84f7c6, qty=1
+2026-03-18T16:42:58.595+05:30  INFO 47220 --- [order-service] [kafka-producer-network-thread | order-service-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=order-service-producer-1] ProducerId set to 0 with epoch 0
+2026-03-18T16:46:33.151+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-4] i.g.r.s.retry.configure.RetryAspect      : Created or retrieved retry 'inventory' with max attempts rate '3'  for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:46:33.152+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-4] i.g.r.s.c.c.CircuitBreakerAspect         : Created or retrieved circuit breaker 'inventory' with failure rate '50.0' for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:46:33.174+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-4] i.g.r.c.i.CircuitBreakerStateMachine     : CircuitBreaker 'inventory' succeeded:
+2026-03-18T16:46:33.175+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-4] i.g.r.c.i.CircuitBreakerStateMachine     : Event SUCCESS published: 2026-03-18T16:46:33.175917700+05:30[Asia/Calcutta]: CircuitBreaker 'inventory' recorded a successful call. Elapsed time: 21 ms
+2026-03-18T16:46:33.183+05:30 ERROR 47220 --- [order-service] [http-nio-8081-exec-4] c.s.o.exception.GlobalExceptionHandler   : Stocks Unaviable for the request product
+
+com.snp.order_service.exception.OutOfStockException: SKU 795fa52a-1ca0-436b-b2d0-c6536f84f7c6 is currently out of stock.
+	at com.snp.order_service.client.service.OrderService.placeOrderNew(OrderService.java:72) ~[classes/:na]
+	at com.snp.order_service.controller.OrderController.placeOrders(OrderController.java:52) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.50.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.50.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-03-18T16:47:23.910+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-5] i.g.r.s.retry.configure.RetryAspect      : Created or retrieved retry 'inventory' with max attempts rate '3'  for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:47:23.911+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-5] i.g.r.s.c.c.CircuitBreakerAspect         : Created or retrieved circuit breaker 'inventory' with failure rate '50.0' for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:47:23.934+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-5] i.g.r.c.i.CircuitBreakerStateMachine     : CircuitBreaker 'inventory' succeeded:
+2026-03-18T16:47:23.935+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-5] i.g.r.c.i.CircuitBreakerStateMachine     : Event SUCCESS published: 2026-03-18T16:47:23.935980400+05:30[Asia/Calcutta]: CircuitBreaker 'inventory' recorded a successful call. Elapsed time: 22 ms
+2026-03-18T16:47:23.935+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-5] c.s.o.client.service.OrderService        : Start - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=f6d7ac96-ba56-4c54-9b5c-e26fb06a900b, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T16:47:23.937+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-5] c.s.o.client.service.OrderService        : End - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=f6d7ac96-ba56-4c54-9b5c-e26fb06a900b, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T16:47:23.937+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-5] c.s.o.client.service.OrderService        : Order placed. orderNumber=f6d7ac96-ba56-4c54-9b5c-e26fb06a900b, sku=795fa52a-1ca0-436b-b2d0-c6536f84f7c6, qty=2
+2026-03-18T16:47:39.237+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-6] i.g.r.s.retry.configure.RetryAspect      : Created or retrieved retry 'inventory' with max attempts rate '3'  for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:47:39.240+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-6] i.g.r.s.c.c.CircuitBreakerAspect         : Created or retrieved circuit breaker 'inventory' with failure rate '50.0' for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:47:39.255+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-6] i.g.r.c.i.CircuitBreakerStateMachine     : CircuitBreaker 'inventory' succeeded:
+2026-03-18T16:47:39.256+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-6] i.g.r.c.i.CircuitBreakerStateMachine     : Event SUCCESS published: 2026-03-18T16:47:39.256598900+05:30[Asia/Calcutta]: CircuitBreaker 'inventory' recorded a successful call. Elapsed time: 13 ms
+2026-03-18T16:47:39.258+05:30 ERROR 47220 --- [order-service] [http-nio-8081-exec-6] c.s.o.exception.GlobalExceptionHandler   : Stocks Unaviable for the request product
+
+com.snp.order_service.exception.OutOfStockException: SKU 795fa52a-1ca0-436b-b2d0-c6536f84f7c6 is currently out of stock.
+	at com.snp.order_service.client.service.OrderService.placeOrderNew(OrderService.java:72) ~[classes/:na]
+	at com.snp.order_service.controller.OrderController.placeOrders(OrderController.java:52) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.50.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.15.jar:6.2.15]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.50.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.15.jar:6.2.15]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.50.jar:10.1.50]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-03-18T16:47:54.505+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-7] i.g.r.s.retry.configure.RetryAspect      : Created or retrieved retry 'inventory' with max attempts rate '3'  for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:47:54.508+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-7] i.g.r.s.c.c.CircuitBreakerAspect         : Created or retrieved circuit breaker 'inventory' with failure rate '50.0' for method: 'com.snp.order_service.client.service.InventoryService#isInStock'
+2026-03-18T16:47:54.522+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-7] i.g.r.c.i.CircuitBreakerStateMachine     : CircuitBreaker 'inventory' succeeded:
+2026-03-18T16:47:54.523+05:30 DEBUG 47220 --- [order-service] [http-nio-8081-exec-7] i.g.r.c.i.CircuitBreakerStateMachine     : Event SUCCESS published: 2026-03-18T16:47:54.523234300+05:30[Asia/Calcutta]: CircuitBreaker 'inventory' recorded a successful call. Elapsed time: 13 ms
+2026-03-18T16:47:54.523+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-7] c.s.o.client.service.OrderService        : Start - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=299575b8-46f9-438f-81d9-9e9d12e5a6bd, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T16:47:54.524+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-7] c.s.o.client.service.OrderService        : End - Sending OrderPlacedEvent OrderPlacedEvent [orderNumber=299575b8-46f9-438f-81d9-9e9d12e5a6bd, email=sk123@email.com, firstName=sai, lastName=krishna] to Kafka topic order-placed
+2026-03-18T16:47:54.525+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-7] c.s.o.client.service.OrderService        : Order placed. orderNumber=299575b8-46f9-438f-81d9-9e9d12e5a6bd, sku=795fa52a-1ca0-436b-b2d0-c6536f84f7c6, qty=3
+2026-03-18T16:59:05.104+05:30  INFO 47220 --- [order-service] [http-nio-8081-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 581 ms
